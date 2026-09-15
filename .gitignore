@@ -1,0 +1,25 @@
+# Nuxt
+.nuxt/
+.output/
+.data/
+node_modules/
+dist/
+
+# Tests
+coverage/
+
+# Env
+.env
+
+# Logs
+*.log
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
